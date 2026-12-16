@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "sourceCheckedOn": "2026-10-31",
+  "sdk": {
+    "version": "10.0.403",
+    "channel": "10.0",
+    "indexUrl": "https://builds.dotnet.microsoft.com/dotnet/release-metadata/releases-index.json",
+    "channelUrl": "https://builds.dotnet.microsoft.com/dotnet/release-metadata/10.0/releases.json"
+  },
+  "webView2Sdk": {
+    "version": "1.0.4314.35",
+    "sourceUrl": "https://api.nuget.org/v3-flatcontainer/microsoft.web.webview2/index.json"
+  },
+  "testPackages": {
+    "Microsoft.NET.Test.Sdk": "17.14.1",
+    "xunit": "2.9.3",
+    "xunit.runner.visualstudio": "2.8.2",
+    "sourceUrl": "https://api.nuget.org/v3/index.json",
+    "verification": "Exact package versions restored successfully on 2026-10-31; NuGet-generated packages.lock.json records content hashes."
+  },
+  "fixedRuntime": {
+    "version": "156.0.4314.58",
+    "architecture": "x64",
+    "sourcePageUrl": "https://developer.microsoft.com/en-us/microsoft-edge/webview2/",
+    "packageUrl": "https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/b7919cc9-680d-4253-bf32-732988e68aa6/Microsoft.WebView2.FixedVersionRuntime.156.0.4314.58.x64.cab"
+  }
+}

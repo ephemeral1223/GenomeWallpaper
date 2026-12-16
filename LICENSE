@@ -1,0 +1,103 @@
+GenomeWallpaper No-Sale Source License 1.0
+Identifier: LicenseRef-GenomeWallpaper-No-Sale-1.0
+
+Copyright (c) 2026 Tomas Wade, to the extent copyright subsists and is held
+by the named holder. Other contributors retain rights in their contributions.
+
+1. Covered material
+
+This license applies only to original project code and accompanying material
+expressly offered under it, and only to the extent the relevant rights holder
+has rights to license that material (the "Covered Material"). Separately
+identified third-party software, fonts, runtimes, data and other works retain
+their own terms. This license does not create exclusive rights in facts,
+public-domain material or material not protected by applicable law.
+
+"Licensor" means each rights holder offering Covered Material under these
+terms. "You" means a person or organization exercising these permissions.
+
+2. Permission
+
+Subject to these terms, each Licensor grants You a worldwide, nonexclusive,
+royalty-free copyright license to use, reproduce, study, modify, create works
+based on, and distribute Covered Material in source or compiled form.
+Personal, educational, research and internal business use are permitted,
+including use and modification by for-profit organizations. No separate
+permission is needed for an activity already permitted by these terms.
+
+3. No sale of the software or modified versions
+
+Without separate express written permission from the relevant rights
+holders, You may not sell Covered Material, or a software version containing
+a substantial portion of it, whether original, modified, renamed, or combined
+with other software. This includes charging for a copy, download, access to
+a distributed copy, or a license or subscription needed to use such a copy.
+Including it in a paid software bundle, or describing such a payment as a
+mandatory donation or another fee, does not avoid this restriction.
+
+This is a restriction on selling the software, not a general prohibition on
+all commercial activity. Internal business use, and charging for consulting,
+support, training or a hosted service that does not distribute paid copies or
+sell software-use licenses, are not prohibited merely because money is earned.
+For example, a separately sold support service must not be a required payment
+for obtaining or using a distributed copy. Voluntary donations that do not
+condition access or use are permitted. Merely using this software with a
+separately obtained paid operating system or wallpaper host is also permitted.
+
+4. Preserve notices
+
+Every distribution containing any substantial portion of Covered Material
+must preserve applicable copyright notices, include a complete copy of this
+LICENSE and the accompanying NOTICE, and retain relevant third-party notices.
+Compiled distributions may provide these as accompanying files. You must not
+remove or replace these notices, imply that the original Covered Material is
+available under terms permitting its sale, or present Your modified release
+as an official release endorsed by the original maintainer without permission.
+Clearly identify modified distributions as modified.
+
+These terms continue to apply to Covered Material within modified or combined
+works. This license does not require publication of source code for Your
+independently authored modifications. A free distribution of a modification
+must still comply with the no-sale and notice requirements for Covered Material.
+
+5. Contributions and separate permissions
+
+Repository ownership does not transfer contributors' copyrights. Contributing
+material under this license grants its permissions, not ownership or an
+automatic right for the maintainer to sell or commercially relicense a whole
+version containing other contributors' material. Each holder may separately
+authorize uses of material they have the right to license.
+
+This license does not grant access to, write permission for, or a right to have
+changes accepted into the official repository. Acceptance and publication of
+official releases remain decisions of the maintainer and authorized persons.
+
+A later license change does not retroactively withdraw permissions validly
+granted for an earlier copy, provided the recipient complies with those terms.
+
+6. Other rights and agreements
+
+No trademark, service-mark or endorsement right is granted. Acts permitted
+without a license under applicable law, including statutory exceptions, are
+unaffected. Separate agreements accepted with hosting or other service
+providers are not overridden by this license.
+
+7. Breach
+
+Permissions granted by a Licensor terminate if You materially breach these
+terms. That Licensor may expressly reinstate them in writing. Termination
+does not revoke compliant downstream recipients' permissions or remove
+obligations applying to copies already distributed. Silence is not separate
+permission to sell the software.
+
+8. Disclaimer
+
+TO THE EXTENT PERMITTED BY APPLICABLE LAW, THE COVERED MATERIAL IS PROVIDED
+"AS IS", WITHOUT WARRANTIES OF ANY KIND. NO LICENSOR OR CONTRIBUTOR SHALL
+BE LIABLE FOR CLAIMS, DAMAGES OR OTHER LIABILITY ARISING FROM ITS USE OR
+DISTRIBUTION, EXCEPT WHERE APPLICABLE LAW DOES NOT ALLOW SUCH EXCLUSION.
+
+This is a custom source-available license, not an OSI-approved open-source
+license or an unmodified MIT, GPL, PolyForm or Creative Commons license.
+The English text of this LICENSE states the terms; accompanying Chinese
+explanations are reading aids and do not change these permissions.

@@ -1,0 +1,57 @@
+# Dependencies, cached tools and generated artifacts
+node_modules/
+.pnpm-store/
+.tools/
+.local/
+.tmp/
+dist/
+**/bin/
+**/obj/
+coverage/
+# Local collaboration history, diagnostics and reference media
+reports/
+docs/context/
+docs/reference/
+preview/runs/
+AGENTS.md
+.agents/
+*.mp4
+*.webm
+*.zip
+*.zip.sha256
+*.zip.validation.json
+# Local secrets, pairing and user state
+.env
+.env.*
+!.env.example
+bridge.json
+pairing.json
+current.json
+settings.json
+*.user
+*.suo
+*.log
+*.pdb
+
+# Local IDE state and user genomes (curated fixtures stay versioned)
+.codex/
+.aws/
+.trae/
+.history/
+*.gb
+*.gbk
+*.gbff
+*.genbank
+*.fa
+*.fasta
+*.fna
+*.gff
+*.gff3
+*.gtf
+*.dnawall
+*.gbff.gz
+!tests/fixtures/**
+
+# Python generated caches
+__pycache__/
+*.py[cod]

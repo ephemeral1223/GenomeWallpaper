@@ -1,0 +1,62 @@
+LOCUS       double56 56 bp ds-DNA linear
+DEFINITION  SYNTHETIC V2 geometry fixture; not a natural biological sample.
+FEATURES             Location/Qualifiers
+     misc_feature    3..12
+                     /label="synthetic positive feature"
+     misc_feature    complement(35..48)
+                     /label="synthetic negative feature"
+ORIGIN
+        1 acgttgcaacgttgcaacgttgcaacgttgcaacgttgcaacgttgcaacgttgca
+//
+LOCUS       single56 56 bp ss-DNA linear
+DEFINITION  SYNTHETIC V2 geometry fixture; not a natural biological sample.
+FEATURES             Location/Qualifiers
+     misc_feature    3..12
+                     /label="synthetic positive feature"
+     misc_feature    complement(35..48)
+                     /label="synthetic negative feature"
+ORIGIN
+        1 acgttgcaacgttgcaacgttgcaacgttgcaacgttgcaacgttgcaacgttgca
+//
+LOCUS       unknown56 56 bp DNA linear
+DEFINITION  SYNTHETIC V2 geometry fixture; not a natural biological sample.
+FEATURES             Location/Qualifiers
+     misc_feature    3..12
+                     /label="synthetic positive feature"
+     misc_feature    complement(35..48)
+                     /label="synthetic negative feature"
+ORIGIN
+        1 acgttgcaacgttgcaacgttgcaacgttgcaacgttgcaacgttgcaacgttgca
+//
+LOCUS       ambiguous7 7 bp ds-DNA linear
+DEFINITION  SYNTHETIC V2 geometry fixture; not a natural biological sample.
+FEATURES             Location/Qualifiers
+ORIGIN
+        1 acgtryn
+//
+LOCUS       circular10 10 bp ds-DNA circular
+DEFINITION  SYNTHETIC V2 geometry fixture; not a natural biological sample.
+FEATURES             Location/Qualifiers
+     misc_feature    join(9..10,1..2)
+                     /label="synthetic cross-origin feature"
+ORIGIN
+        1 aattcaaaag
+//
+LOCUS       linear10 10 bp ds-DNA linear
+DEFINITION  SYNTHETIC V2 geometry fixture; not a natural biological sample.
+FEATURES             Location/Qualifiers
+ORIGIN
+        1 aattcaaaag
+//
+LOCUS       unknown10 10 bp DNA 
+DEFINITION  SYNTHETIC V2 geometry fixture; not a natural biological sample.
+FEATURES             Location/Qualifiers
+ORIGIN
+        1 aattcaaaag
+//
+LOCUS       short1 1 bp ss-DNA linear
+DEFINITION  SYNTHETIC V2 geometry fixture; not a natural biological sample.
+FEATURES             Location/Qualifiers
+ORIGIN
+        1 n
+//

@@ -1,0 +1,6 @@
+# Windows CI/probe hosts do not resolve junctions inside Node's ESM resolver,
+# which breaks dependency lookup from a linked package (vitest -> @vitest/utils).
+# hoisted writes real directories instead of links.
+nodeLinker: hoisted
+packages:
+  - "packages/*"

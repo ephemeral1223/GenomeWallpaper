@@ -1,0 +1,11 @@
+{
+  "fixtureId": "pbr322-j01749.1",
+  "file": "pbr322-j01749.1.gb",
+  "sha256": "7660b0fe95a91d492b102192dc72924508a69fda762988aa0923b3d5cc2073f6",
+  "byteLength": 24806,
+  "source": "NCBI Nucleotide efetch (nuccore J01749.1, rettype=gb, retmode=text)",
+  "sourceUrl": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=J01749.1&rettype=gb&retmode=text",
+  "retrievedAtUtc": "2026-11-01T13:51:51.375Z",
+  "accession": "J01749.1",
+  "note": "Reference demo dataset required by the spec (DEMO · pBR322 · J01749.1). NCBI public sequence data."
+}

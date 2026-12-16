@@ -1,0 +1,9 @@
+Prepared source snapshot: standalone-20261109-license-01
+Owner attribution: Tomas Wade
+License: GenomeWallpaper No-Sale Source License 1.0
+Identifier: LicenseRef-GenomeWallpaper-No-Sale-1.0
+Scope: modification, free redistribution and internal business use permitted; sale restricted; preserve notices.
+Accepted application implementation: share-20261107-08; unchanged.
+Source selection, known private-path/credential-pattern checks and staging are audited separately.
+This marker does not claim legal certification, exhaustive provenance review, all-platform acceptance, or actual GitHub publication.
+Read LICENSE, NOTICE, README.md and CONTRIBUTING.md before publishing.

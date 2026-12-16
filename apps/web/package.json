@@ -1,0 +1,11 @@
+{
+  "name": "@genome-wallpaper/web",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "description": "GenomeWallpaper renderer/Worker layer (Task 04/05).",
+  "scripts": {
+    "typecheck": "node ../../scripts/typecheck-web.mjs",
+    "test": "node ../../scripts/run-web-tests.mjs"
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "schemaVersion": 1,
+  "note": "Hand-written golden cases from docs/scientific-contract.md used by task 01. Coordinates are internal 0-based half-open; external 1-based inclusive values are noted per case.",
+  "cases": [
+    {
+      "id": "G1-composition-ACGTRYN",
+      "kind": "composition",
+      "sequence": "ACGTRYN",
+      "expected": {
+        "a": 1,
+        "c": 1,
+        "g": 1,
+        "t": 1,
+        "ambiguous": 3,
+        "lengthBp": 7,
+        "canonical": 4,
+        "gcPercent": 50,
+        "gcFraction": 0.5,
+        "gcSkew": 0,
+        "atSkew": 0
+      }
+    },
+    {
+      "id": "G1-revcomp-ACGTRYN",
+      "kind": "reverseComplement",
+      "sequence": "ACGTRYN",
+      "expected": {
+        "sequence": "NRYACGT"
+      }
+    },
+    {
+      "id": "G1-all-n-gc-unavailable",
+      "kind": "composition",
+      "sequence": "NNN",
+      "expected": {
+        "gcPercentValue": null,
+        "gcPercentReason": "CANONICAL_ZERO",
+        "gcSkewValue": null,
+        "gcSkewReason": "G_PLUS_C_ZERO"
+      }
+    },
+    {
+      "id": "G1-all-a-gc-zero",
+      "kind": "composition",
+      "sequence": "AAAA",
+      "expected": {
+        "gcPercentValue": 0,
+        "gcPercentReason": null,
+        "gcSkewValue": null,
+        "gcSkewReason": "G_PLUS_C_ZERO",
+        "atSkewValue": 1
+      }
+    },
+    {
+      "id": "G1-circular-window-cross-origin",
+      "kind": "circularWindow",
+      "sequence": "AATTCAAAAG",
+      "start": 8,
+      "length": 4,
+      "expected": {
+        "sequence": "AGAA",
+        "intervals": [
+          [
+            8,
+            10
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "G1-linear-window-out-of-bounds",
+      "kind": "linearWindowError",
+      "sequence": "AATTCAAAAG",
+      "start": 8,
+      "length": 4,
+      "expected": {
+        "code": "OUT_OF_BOUNDS"
+      }
+    },
+    {
+      "id": "G1-location-complement-join",
+      "kind": "location",
+      "sequence": "ACGTTGCAACGT",
+      "location": {
+        "kind": "complement",
+        "child": {
+          "kind": "join",
+          "children": [
+            {
+              "kind": "range",
+              "start": 1,
+              "end": 4,
+              "startFuzz": "exact",
+              "endFuzz": "exact"
+            },
+            {
+              "kind": "range",
+              "start": 8,
+              "end": 12,
+              "startFuzz": "exact",
+              "endFuzz": "exact"
+            }
+          ]
+        }
+      },
+      "expected": {
+        "status": "exact",
+        "sequence": "ACGTACG"
+      }
+    },
+    {
+      "id": "G1-location-join-complements",
+      "kind": "location",
+      "sequence": "ACGTTGCAACGT",
+      "location": {
+        "kind": "join",
+        "children": [
+          {
+            "kind": "complement",
+            "child": {
+              "kind": "range",
+              "start": 1,
+              "end": 4,
+              "startFuzz": "exact",
+              "endFuzz": "exact"
+            }
+          },
+          {
+            "kind": "complement",
+            "child": {
+              "kind": "range",
+              "start": 8,
+              "end": 12,
+              "startFuzz": "exact",
+              "endFuzz": "exact"
+            }
+          }
+        ]
+      },
+      "expected": {
+        "status": "exact",
+        "sequence": "ACGACGT"
+      }
+    },
+    {
+      "id": "G1-kmer-skips-ambiguous-window",
+      "kind": "kmer",
+      "sequence": "ACGTNNACGT",
+      "k": 2,
+      "expected": {
+        "validWindows": 6,
+        "totalWindows": 9
+      }
+    }
+  ]
+}

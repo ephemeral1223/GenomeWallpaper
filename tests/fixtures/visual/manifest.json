@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "fixtureId": "helix-boundaries-v1",
+  "file": "helix-boundaries.gb",
+  "sha256": "b7d0cd135d548da7730e88940825db12925c9c408c386962ce1927d1d24d0667",
+  "origin": "Hand-written task06 geometry/science boundary fixtures. Never masquerade as pBR322.",
+  "records": [
+    {
+      "recordId": "double56",
+      "sequence": "ACGTTGCAACGTTGCAACGTTGCAACGTTGCAACGTTGCAACGTTGCAACGTTGCA",
+      "lengthBp": 56,
+      "strandedness": "double",
+      "topology": "linear"
+    },
+    {
+      "recordId": "single56",
+      "sequence": "ACGTTGCAACGTTGCAACGTTGCAACGTTGCAACGTTGCAACGTTGCAACGTTGCA",
+      "lengthBp": 56,
+      "strandedness": "single",
+      "topology": "linear"
+    },
+    {
+      "recordId": "unknown56",
+      "sequence": "ACGTTGCAACGTTGCAACGTTGCAACGTTGCAACGTTGCAACGTTGCAACGTTGCA",
+      "lengthBp": 56,
+      "strandedness": "unknown",
+      "topology": "linear"
+    },
+    {
+      "recordId": "ambiguous7",
+      "sequence": "ACGTRYN",
+      "lengthBp": 7,
+      "strandedness": "double",
+      "topology": "linear"
+    },
+    {
+      "recordId": "circular10",
+      "sequence": "AATTCAAAAG",
+      "lengthBp": 10,
+      "strandedness": "double",
+      "topology": "circular"
+    },
+    {
+      "recordId": "linear10",
+      "sequence": "AATTCAAAAG",
+      "lengthBp": 10,
+      "strandedness": "double",
+      "topology": "linear"
+    },
+    {
+      "recordId": "unknown10",
+      "sequence": "AATTCAAAAG",
+      "lengthBp": 10,
+      "strandedness": "unknown",
+      "topology": "unknown"
+    },
+    {
+      "recordId": "short1",
+      "sequence": "N",
+      "lengthBp": 1,
+      "strandedness": "single",
+      "topology": "linear"
+    }
+  ],
+  "goldens": {
+    "ambiguous7": {
+      "coordinates": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "complement": "TGCAYRN"
+    },
+    "circular10Focus0Detail4": {
+      "coordinates": [
+        9,
+        0,
+        1,
+        2
+      ],
+      "reference": "GAAT",
+      "complement": "CTTA"
+    },
+    "linear10Focus9Detail4": {
+      "coordinates": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "reference": "AAAG",
+      "complement": "TTTC"
+    }
+  }
+}

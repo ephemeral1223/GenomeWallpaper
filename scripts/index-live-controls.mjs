@@ -1,0 +1,18 @@
+import assert from 'node:assert/strict';
+import { createHash } from 'node:crypto';
+import { readFileSync, readdirSync, statSync, writeFileSync } from 'node:fs';
+import { resolve, join, relative } from 'node:path';
+const repo = resolve(import.meta.dirname, '..');
+const out = join(repo, 'reports/live-controls-fix-2026-11-03/evidence');
+const hash = path => createHash('sha256').update(readFileSync(path)).digest('hex');
+const entry = path => ({ path: relative(repo, path).replaceAll('\\', '/'), bytes: statSync(path).size, sha256: hash(path) });
+const walk = path => readdirSync(path, { withFileTypes: true }).flatMap(e => e.isDirectory() ? walk(join(path, e.name)) : [join(path, e.name)]);
+const paths = ['apps/web/src/ui/reconcile.ts', 'apps/web/src/hud/render-hud.ts', 'apps/web/src/hud/render-shell.ts', 'apps/web/src/hud/render-main.ts', 'apps/web/src/hud/render-controls.ts', 'apps/web/src/hud/interactions.ts', 'apps/web/src/main.ts', 'apps/web/src/helix/experience.ts', 'apps/web/src/client/view-controller.ts', 'apps/web/src/theme/theme.css', 'apps/web/test/live-controls.test.ts', 'apps/web/test/view-sync.test.ts', 'apps/web/test/hud-render.test.ts', 'preview/start-g0.ps1', 'scripts/check-live-controls.mjs', 'scripts/capture-integration.mjs', 'scripts/capture-helix.mjs', 'scripts/index-live-controls.mjs', 'package.json', 'docs/visual-spec.md'];
+writeFileSync(join(out, 'source-index.json'), JSON.stringify({ note: 'Scoped changed-file snapshot; no Git history is available.', files: paths.map(path => entry(join(repo, path))) }, null, 2));
+const we = join(repo, 'dist/we'), portable = join(repo, 'dist/portable/012/web');
+const files = walk(we).map(path => { const counterpart = join(portable, relative(we, path)); assert.equal(hash(path), hash(counterpart), relative(we, path)); return entry(path); });
+const nativeHash = hash(join(repo, 'dist/portable/012/GenomeWallpaper.Host.dll'));
+assert.equal(nativeHash, hash(join(repo, 'dist/portable/011/GenomeWallpaper.Host.dll')));
+assert.equal(hash(join(repo, '.tools/web-js/assets/app.js')), hash(join(we, 'assets/app.js')));
+writeFileSync(join(out, 'artifact-verification.json'), JSON.stringify({ candidate: '012', webFilesMatch: true, browserAppMatches: true, nativeDllMatches011: true, nativeDllSha256: nativeHash, files }, null, 2));
+console.log(`Verified ${files.length} packaged web files; preview bundle matches. Native DLL unchanged from 011.`);

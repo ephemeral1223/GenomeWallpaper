@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="apps/windows/GenomeWallpaper.Host/GenomeWallpaper.Host.csproj" />
+  <Project Path="apps/windows/GenomeWallpaper.Host.Tests/GenomeWallpaper.Host.Tests.csproj" />
+</Solution>

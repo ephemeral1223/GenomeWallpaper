@@ -1,0 +1,42 @@
+import 'fake-indexeddb/auto';
+import { test } from 'vitest';
+import assert from 'node:assert/strict';
+import { Application } from './application.ts';
+import { IndexedDBStore } from '../store/indexed-db.ts';
+import { InProcessWorker } from '../../test/in-process-worker.ts';
+import { DEMO_GENBANK } from '../data/demo-genbank.ts';
+
+test('production ownership path retains failed imports, reopens IDB, and rebuilds a crashed worker', async () => {
+  const dbName = 'application-recovery-' + Date.now();
+  const firstStore = new IndexedDBStore({ dbName });
+  const workers: InProcessWorker[] = [];
+  const factory = () => { const worker = new InProcessWorker(); workers.push(worker); return worker; };
+  const app = new Application(firstStore, factory);
+  await app.import([{ sourceFileId: 'demo-pbr322', displayName: 'pbr322.gb', bytes: new TextEncoder().encode(DEMO_GENBANK).buffer }]);
+  const view = await app.view({ focusBp: 99 });
+  assert.equal(view.presentation.lengthBp, 4361);
+  assert.equal(view.presentation.datasetRevision, view.state.datasetRevision);
+  const pairs: Record<string, string> = { A: 'T', T: 'A', C: 'G', G: 'C' };
+  for (let i = 0; i < view.presentation.detail.sequence.length; i++) assert.equal(view.presentation.detail.complement[i], pairs[view.presentation.detail.sequence[i]!]);
+  await assert.rejects(app.import([{ sourceFileId: 'broken', displayName: 'broken.gb', bytes: new TextEncoder().encode('LOCUS X 1 bp DNA\n//').buffer }]));
+  await assert.rejects(app.import([{ sourceFileId: 'unterminated', displayName: 'broken.gb', bytes: new TextEncoder().encode('LOCUS INVALID\nnot a valid genome\n').buffer }]));
+  assert.equal(app.snapshot, view);
+  assert.equal((await firstStore.readActiveDataset())?.datasetRevision, view.state.datasetRevision);
+  assert.equal((await app.view({ focusBp: 120 })).presentation.focusBase.position1, 121);
+  app.dispose(); firstStore.close();
+
+  const reopened = new IndexedDBStore({ dbName });
+  let recovered!: () => void;
+  const complete = new Promise<void>(resolve => { recovered = resolve; });
+  const second = new Application(reopened, factory, code => { if (code === 'WORKER_RECOVERED') recovered(); });
+  assert.equal(await second.restore(), true);
+  await second.view({ focusBp: 120 });
+  const previousWorker = workers.at(-1)!;
+  previousWorker.crash();
+  await complete;
+  assert.notEqual(workers.at(-1), previousWorker);
+  assert.equal(second.snapshot?.state.focusBp, 120);
+  assert.equal(second.snapshot?.detail.sequence.byteLength, 56);
+  assert.equal(second.snapshot?.presentation.datasetRevision, view.state.datasetRevision);
+  second.dispose(); reopened.close();
+});
