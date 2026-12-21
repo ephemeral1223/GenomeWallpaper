@@ -24,4 +24,6 @@
 
 ## 许可
 
-项目自身依法可授权的内容采用 **GenomeWallpaper No-Sale Source License 1.0**（LicenseRef-GenomeWallpaper-No-Sale-1.0）。允许使用、修改、免费分发及企业内部使用；禁止售卖软件或修改版，要求保留版权、完整 LICENSE、NOTICE 和第三方声明。独立收费支持或不出售软件副本/使用许可的服务没有被全面禁止。正式条款见 LICENSE，中文行为示例见 docs/licensing/LICENSE.zh-CN.md。
+项目自身依法可授权的内容采用 **GenomeWallpaper No-Sale Source License 1.1**（LicenseRef-GenomeWallpaper-No-Sale-1.1）。允许使用、修改、免费分发及企业内部使用；禁止售卖软件或修改版，要求保留版权、完整 LICENSE、NOTICE 和第三方声明。独立收费支持或不出售软件副本/使用许可的服务没有被全面禁止。正式条款见 LICENSE，中文行为示例见 docs/licensing/LICENSE.zh-CN.md。
+
+第 3A 条不向 Anthropic 及其规定的关联方和代理人授予使用权，包括抓取、训练和评测。不得明知供其自身使用而专门提供项目内容。普通用户仍可为自己的合规目的选择开发工具。

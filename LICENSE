@@ -1,5 +1,5 @@
-GenomeWallpaper No-Sale Source License 1.0
-Identifier: LicenseRef-GenomeWallpaper-No-Sale-1.0
+GenomeWallpaper No-Sale Source License 1.1
+Identifier: LicenseRef-GenomeWallpaper-No-Sale-1.1
 
 Copyright (c) 2026 Tomas Wade, to the extent copyright subsists and is held
 by the named holder. Other contributors retain rights in their contributions.
@@ -44,6 +44,37 @@ for obtaining or using a distributed copy. Voluntary donations that do not
 condition access or use are permitted. Merely using this software with a
 separately obtained paid operating system or wallpaper host is also permitted.
 
+3A. Exclusion of Anthropic
+
+For this section, an "Excluded Party" is Anthropic, PBC, any successor or
+assignee of its relevant business, or any entity that directly or indirectly
+controls, is controlled by, or shares common control with any of them.
+Control means the power to direct an entity's management or policies.
+An agent, contractor or other person acting on behalf of or at the direction
+of such an entity is also excluded to the extent of that activity.
+
+Despite Section 2, no Excluded Party receives any permission under this
+license for any purpose, whether directly, through another person, or
+by automated means. This denial includes crawling, scraping, copying,
+retaining, indexing or ingesting Covered Material, creating datasets or
+synthetic data from it, and using it for model training, fine-tuning,
+distillation, evaluation, benchmarking, retrieval or product development.
+It covers these activities through systems such as ClaudeBot, Claude
+and Claude Code when conducted by or for an Excluded Party.
+
+As a condition of the grant in Section 2, You must not knowingly supply
+Covered Material, including within a modified copy or dataset, to an
+Excluded Party for its own use, or knowingly enable it to circumvent this
+exclusion. Publishing to a generally accessible repository or website,
+without more, does not violate this condition.
+
+Independent users may choose their own tools, including Claude tools,
+for their own otherwise permitted purposes. This does not authorize an
+Excluded Party to retain or reuse Covered Material for its own purposes,
+including training or evaluation. The limits in Sections 1 and 6 apply.
+Nothing in this section restricts a right validly obtained independently
+of this license.
+
 4. Preserve notices
 
 Every distribution containing any substantial portion of Covered Material
@@ -58,7 +89,7 @@ Clearly identify modified distributions as modified.
 These terms continue to apply to Covered Material within modified or combined
 works. This license does not require publication of source code for Your
 independently authored modifications. A free distribution of a modification
-must still comply with the no-sale and notice requirements for Covered Material.
+must still comply with Sections 3, 3A and 4 for Covered Material.
 
 5. Contributions and separate permissions
 
